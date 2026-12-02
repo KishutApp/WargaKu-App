@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WargaKu — Administrasi Lingkungan</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#38bdf8">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+  <div id="authGate" class="auth-gate hidden"></div>
+
+  <div id="appContainer" class="app-shell hidden">
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-mark">
+          <div id="brandIconBox" class="brand-icon">WK</div>
+          <div>
+            <div class="brand-title">WargaKu</div>
+            <div id="sidebarSubtitle" class="brand-subtitle"></div>
+          </div>
+        </div>
+        <button type="button" id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Tutup Menu">&times;</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button type="button" class="nav-item active" data-page="dashboard">Dashboard</button>
+        <button type="button" class="nav-item" data-page="warga">Data Warga</button>
+        <button type="button" class="nav-item" data-page="pengurus">Data Pengurus</button>
+        <button type="button" class="nav-item" data-page="karangtaruna">Karang Taruna</button>
+        <button type="button" class="nav-item" data-page="iuran">Iuran Warga</button>
+        <button type="button" class="nav-item" data-page="keuangan">Keuangan Lingkungan</button>
+        <button type="button" class="nav-item" data-page="informasi">Informasi &amp; Pengumuman</button>
+        <button type="button" class="nav-item" data-page="kegiatan">Agenda Kegiatan</button>
+        <button type="button" class="nav-item" data-page="ronda">Jadwal Ronda Malam</button>
+        <button type="button" class="nav-item" data-page="aspirasi">Aspirasi</button>
+        <button type="button" class="nav-item" data-page="kritiksaran">Kritik &amp; Saran</button>
+        <button type="button" class="nav-item" data-page="pengaturan">Identitas &amp; Icon Desa</button>
+        <button type="button" class="nav-item" data-page="akun">Kelola Akun</button>
+        <button type="button" class="nav-item" data-page="lain">Lain-Lain &amp; Utilitas</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" id="logoutBtn" class="btn btn-outline btn-block">Keluar</button>
+      </div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Buka Menu">&#9776;</button>
+          <h1 id="pageTitle" class="page-title">Dashboard</h1>
+          <span id="headerEnvName" class="env-badge hidden"></span>
+        </div>
+        <div class="topbar-right">
+          <span id="currentDateDisplay" class="date-display"></span>
+          <span id="sessionUserBadge" class="session-badge hidden"></span>
+        </div>
+      </header>
+
+      <section class="hero-strip">
+        <div id="bannerIconBox" class="hero-icon">WK</div>
+        <div>
+          <div class="hero-title">Sistem Informasi &amp; Administrasi Lingkungan</div>
+          <div id="bannerSubtext" class="hero-subtitle"></div>
+        </div>
+      </section>
+
+      <main id="contentArea" class="content-area"></main>
+    </div>
+  </div>
+
+  <div id="appModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle" class="modal-title">Form</h3>
+        <button type="button" id="closeModalBtn" class="icon-btn" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="modalForm" class="modal-body"></form>
+    </div>
+  </div>
+
+  <div id="familyModal" class="modal-backdrop hidden">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h3 id="familyModalTitle" class="modal-title">Detail Keluarga</h3>
+          <small id="familyModalSubtitle" class="modal-subtitle"></small>
+        </div>
+        <button type="button" id="closeFamilyModalBtn" class="icon-btn" aria-label="Tutup">&times;</button>
+      </div>
+      <div id="familyModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+    <div id="toastNotification" class="toast hidden"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

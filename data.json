@@ -1,0 +1,295 @@
+{
+  "settings": {
+    "namaDesa": "Desa Baran",
+    "namaLingkungan": "RT 01 & 02 / RW 05 Dukuh Kaden",
+    "ketuaRw": "Mardiono",
+    "alamat": "Kaden, Rt.02 Rw.05 Baran,Cawas",
+    "iconText": "WK",
+    "iconPhoto": "",
+    "customColor1": "#38bdf8",
+    "customColor2": "#c084fc",
+    "customColor3": "#6ee7b7",
+    "backgroundPhoto": ""
+  },
+  "roles": [
+    "Ketua RT",
+    "Bendahara",
+    "Warga"
+  ],
+  "users": [
+    {
+      "id": 1,
+      "nama": "Bpk. Mardiono",
+      "username": "ketuarw",
+      "role": "Ketua RW",
+      "passwordHash": "46cb7600"
+    },
+    {
+      "id": 2,
+      "nama": "Siti Aminah",
+      "username": "bendahara",
+      "role": "Bendahara",
+      "passwordHash": "8e35ca08"
+    },
+    {
+      "id": 3,
+      "nama": "Budi Santoso",
+      "username": "warga01",
+      "role": "Warga",
+      "passwordHash": "50cc40ec"
+    }
+  ],
+  "warga": [
+    {
+      "id": 1,
+      "nik": "3310011205850001",
+      "nama": "Budi Santoso",
+      "kk": "3310011002100001",
+      "blok": "A-01",
+      "hp": "081234567801",
+      "status": "Tetap",
+      "keterangan": "Kepala Keluarga"
+    },
+    {
+      "id": 2,
+      "nik": "3310015408880002",
+      "nama": "Dewi Lestari",
+      "kk": "3310011002100001",
+      "blok": "A-01",
+      "hp": "081234567802",
+      "status": "Tetap",
+      "keterangan": "Istri"
+    },
+    {
+      "id": 3,
+      "nik": "3310012011920003",
+      "nama": "Rizky Pratama",
+      "kk": "3310011002100002",
+      "blok": "A-05",
+      "hp": "081234567803",
+      "status": "Kontrak",
+      "keterangan": "Kepala Keluarga"
+    },
+    {
+      "id": 4,
+      "nik": "3310010903780004",
+      "nama": "Hendra Wijaya",
+      "kk": "3310011002100003",
+      "blok": "B-02",
+      "hp": "081234567804",
+      "status": "Tetap",
+      "keterangan": "Kepala Keluarga"
+    }
+  ],
+  "pengurus": [
+    {
+      "id": 1,
+      "nama": "Hendra Wijaya",
+      "jabatan": "Ketua RT",
+      "blok": "B-02",
+      "hp": "081234567804",
+      "periode": "2025 - 2028",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "nama": "Siti Aminah",
+      "jabatan": "Bendahara",
+      "blok": "B-04",
+      "hp": "081234567805",
+      "periode": "2025 - 2028",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "nama": "Agus Setiawan",
+      "jabatan": "Sekretaris",
+      "blok": "A-03",
+      "hp": "081234567806",
+      "periode": "2025 - 2028",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "nama": "Darmanto",
+      "jabatan": "Seksi Keamanan",
+      "blok": "C-01",
+      "hp": "081234567807",
+      "periode": "2025 - 2028",
+      "status": "Aktif"
+    }
+  ],
+  "karangTaruna": [
+    {
+      "id": 1,
+      "nama": "Naufal Hakim",
+      "posisi": "Ketua Karang Taruna",
+      "noWa": "081234567811",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "nama": "Aulia Rahma",
+      "posisi": "Sekretaris & Humas",
+      "noWa": "081234567812",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "nama": "Bagas Aditya",
+      "posisi": "Koordinator Olahraga",
+      "noWa": "081234567813",
+      "status": "Aktif"
+    }
+  ],
+  "iuran": [
+    {
+      "id": 1,
+      "warga": "Budi Santoso",
+      "blok": "A-01",
+      "bulan": "2026-12",
+      "jenis": "Blok",
+      "nominal": 30000,
+      "status": "Lunas",
+      "tanggalBayar": "2026-12-02"
+    },
+    {
+      "id": 2,
+      "warga": "Budi Santoso",
+      "blok": "A-01",
+      "bulan": "2026-12",
+      "jenis": "Dansos",
+      "nominal": 15000,
+      "status": "Lunas",
+      "tanggalBayar": "2026-12-02"
+    },
+    {
+      "id": 3,
+      "warga": "Rizky Pratama",
+      "blok": "A-05",
+      "bulan": "2026-12",
+      "jenis": "17",
+      "nominal": 20000,
+      "status": "Belum Lunas",
+      "tanggalBayar": "-"
+    },
+    {
+      "id": 4,
+      "warga": "Hendra Wijaya",
+      "blok": "B-02",
+      "bulan": "2026-12",
+      "jenis": "Blok",
+      "nominal": 30000,
+      "status": "Lunas",
+      "tanggalBayar": "2026-12-01"
+    }
+  ],
+  "keuangan": [
+    {
+      "id": 1,
+      "tanggal": "2026-12-01",
+      "jenis": "Pemasukan",
+      "kategori": "Iuran Warga",
+      "uraian": "Setoran iuran awal Desember",
+      "nominal": 100000
+    },
+    {
+      "id": 2,
+      "tanggal": "2026-12-02",
+      "jenis": "Pengeluaran",
+      "kategori": "Kebersihan",
+      "uraian": "Pembelian plastik sampah & sapu",
+      "nominal": 85000
+    }
+  ],
+  "informasi": [
+    {
+      "id": 1,
+      "judul": "Kerja Bakti Bulanan Lingkungan",
+      "tanggal": "2026-12-06",
+      "kategori": "Kegiatan",
+      "isi": "Diharapkan seluruh warga hadir pukul 07.00 WIB membawa peralatan kebersihan ringan."
+    },
+    {
+      "id": 2,
+      "judul": "Pembayaran Iuran Rutin Bulan Desember",
+      "tanggal": "2026-12-02",
+      "kategori": "Keuangan",
+      "isi": "Pembayaran iuran dapat dilakukan melalui bendahara RT atau pencatatan langsung."
+    }
+  ],
+  "kegiatan": [
+    {
+      "id": 1,
+      "nama": "Kerja Bakti & Pembersihan Drainase",
+      "tanggal": "2026-12-06",
+      "waktu": "07:00 WIB",
+      "lokasi": "Seluruh Blok RT 04",
+      "penanggungJawab": "Seksi Kebersihan",
+      "status": "Terjadwal"
+    },
+    {
+      "id": 2,
+      "nama": "Rapat Evaluasi Keamanan & Ronda",
+      "tanggal": "2026-12-13",
+      "waktu": "19:30 WIB",
+      "lokasi": "Pos Ronda Utama",
+      "penanggungJawab": "Ketua RT & Keamanan",
+      "status": "Terjadwal"
+    }
+  ],
+  "ronda": [
+    {
+      "id": 1,
+      "hari": "Senin",
+      "shift": "22:00 - 03:00 WIB",
+      "petugas": "Budi Santoso, Rizky Pratama, Bagas Aditya",
+      "pos": "Pos Utama Blok A",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "hari": "Rabu",
+      "shift": "22:00 - 03:00 WIB",
+      "petugas": "Hendra Wijaya, Darmanto, Naufal Hakim",
+      "pos": "Pos Utama Blok A",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "hari": "Sabtu",
+      "shift": "22:00 - 04:00 WIB",
+      "petugas": "Agus Setiawan, Budi Santoso, Naufal Hakim",
+      "pos": "Pos Utama Blok A",
+      "status": "Aktif"
+    }
+  ],
+  "aspirasi": [
+    {
+      "id": 1,
+      "pengirim": "Budi Santoso (A-01)",
+      "tanggal": "2026-12-01",
+      "topik": "Penerangan Jalan",
+      "isi": "Mohon penambahan lampu LED di ujung gang Blok A.",
+      "status": "Ditindaklanjuti"
+    },
+    {
+      "id": 2,
+      "pengirim": "Dewi Lestari (A-01)",
+      "tanggal": "2026-12-02",
+      "topik": "Bank Sampah",
+      "isi": "Usulan jadwal pilah sampah organik dan anorganik tiap akhir pekan.",
+      "status": "Baru"
+    }
+  ],
+  "kritikSaran": [
+    {
+      "id": 1,
+      "pengirim": "Rizky Pratama (A-05)",
+      "tanggal": "2026-12-01",
+      "kategori": "Fasilitas",
+      "isi": "Sebaiknya papan pengumuman di pos ronda diperbarui agar mudah dibaca malam hari.",
+      "status": "Ditinjau"
+    }
+  ]
+}
